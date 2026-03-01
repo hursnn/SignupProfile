@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="SignupProfile.Views.ProfilePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Profile">
+
+    <VerticalStackLayout Padding="20" Spacing="12">
+
+        <Label Text="Signup Successful!"
+               FontSize="26"
+               FontAttributes="Bold" />
+
+        <Label Text="Your account has been created."
+               FontSize="16" />
+
+        <Label x:Name="UsernameLabel"
+               FontSize="16" />
+
+        <Label x:Name="EmailLabel"
+               FontSize="16" />
+
+        <Button Text="Sign Out"
+                Clicked="OnSignOutClicked" />
+
+    </VerticalStackLayout>
+</ContentPage>
